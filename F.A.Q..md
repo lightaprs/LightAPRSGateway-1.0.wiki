@@ -80,6 +80,14 @@ The ABS enclosure measures **88.5 x 63 x 27.5 mm**.
 
 ## Software
 
+### Does the APRS Monitor work without an internet connection?
+
+Yes and no. The **APRS monitoring itself works fully offline** — the board receives APRS packets over RF via Direwolf and displays them in the web interface (station list, signal levels, paths, distances) regardless of internet connectivity.
+
+However, the **map tiles require an internet connection** to load. The map uses OpenStreetMap tiles fetched from the internet, so you need to be online at least once to load the map area you're interested in. Once loaded, **map tiles are cached** by your browser, so previously viewed areas will continue to display even if you go offline later.
+
+The **iGate function** (forwarding packets to APRS-IS) also requires an internet connection. **Digipeater mode** works entirely offline over RF.
+
 ### Can I SSH into the board?
 
 Yes. SSH is enabled by default. Connect via `ssh pico@lightaprs-gateway.local` with the default password `luckfox`. See [How to Connect for the First Time](how_to_connect_first_time.md) for details.
