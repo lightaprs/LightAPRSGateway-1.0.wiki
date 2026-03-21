@@ -100,6 +100,26 @@ Yes. SSH is enabled by default. Connect via `ssh pico@lightaprs-gateway.local` w
 
 **Direwolf 1.8** compiled from source on the device.
 
+### Is there enough RAM and CPU for custom development?
+
+Yes. The default firmware services consume only a small portion of system resources:
+
+| Resource | Total | Used by Default Services | Available |
+|----------|-------|--------------------------|-----------|
+| **RAM** | 210 MB | ~35 MB | ~167 MB |
+| **CPU** | 1.2 GHz ARM Cortex-A7 | Load avg ~0.10 (idle) | Mostly idle |
+| **Storage** | 5.9 GB (usable) | ~2.4 GB | ~3.2 GB free |
+
+The key services are lightweight:
+
+| Service | RAM Usage | CPU Usage |
+|---------|-----------|-----------|
+| Direwolf | ~4 MB | ~9% (during active RX/TX) |
+| lighttpd | ~3 MB | < 1% |
+| NetworkManager | ~9 MB | < 1% |
+
+<img width="500" height="359" alt="lightaprs_gateway_system_info" src="https://github.com/user-attachments/assets/83e8ef03-63f1-4f67-ba18-0129933d1000" />
+
 ### Can I install additional software packages?
 
 Yes. The board runs an Ubuntu 22.04 installation with `apt` package manager. You can install additional packages as needed, keeping in mind the 8 GB eMMC storage limit.
