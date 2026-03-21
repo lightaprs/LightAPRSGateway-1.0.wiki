@@ -122,8 +122,8 @@ The key services are lightweight:
 
 ### Can I install additional software packages?
 
-Yes. The board runs an Ubuntu 22.04 installation with `apt` package manager. You can install additional packages as needed, keeping in mind the 8 GB eMMC storage limit.
+Yes. The board runs an Ubuntu 22.04 installation with `apt` package manager. You can install additional packages as needed, keeping in mind the available storage space (~3.2 GB free by default).
 
 ### I messed up the operating system. Can I restore it?
 
-Yes. You can re-flash the factory firmware image to restore everything to default. See [Firmware Image Update Guide](firmware_image_update_guide.md) for step-by-step instructions.
+Yes. You can re-flash the factory firmware image to restore everything to default. See [Firmware Image Update Guide](https://github.com/lightaprs/LightAPRSGateway-1.0/wiki/Firmware-Image-Update-Guide) for step-by-step instructions.
