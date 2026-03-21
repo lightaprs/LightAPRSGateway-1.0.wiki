@@ -20,7 +20,13 @@ Yes. The SA818V transceiver supports the **134–174 MHz** VHF range. You can ch
 
 ### Can I adjust the transmit power?
 
-Yes. The SA818V supports two power levels: **1W (high)** and **0.5W (low)**.
+Yes. The SA818V supports two power levels: **1W (high, default)** and **0.5W (low)**. To switch to low power, uncomment the following line in `/etc/rc.local`:
+
+```bash
+#echo 0 > /sys/class/gpio/gpio52/value 2>/dev/null # Radio Output 0.5 Watt (Default 1 Watt)
+```
+
+Remove the `#` at the beginning and reboot. To switch back to 1W, comment the line out again.
 
 ## Licensing & Operation Modes
 
