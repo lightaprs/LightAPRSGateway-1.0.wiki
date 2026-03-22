@@ -2,6 +2,8 @@
 
 This guide covers the most common Direwolf configuration tasks for the LightAPRS Gateway. You can edit the configuration through the **web interface** (Direwolf Config page) or by editing `/home/pico/direwolf.conf` via SSH.
 
+<img width="500" height="268" alt="image" src="https://github.com/user-attachments/assets/57373f2b-3746-4ef0-a7b1-a338486cdd0b" />
+
 > **Note:** After saving changes, Direwolf will automatically restart to apply the new configuration. A backup of your previous config is created in `/home/pico/direwolf_backups/`.
 
 ## Setting Your Callsign
