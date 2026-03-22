@@ -98,7 +98,7 @@ Yes. SSH is enabled by default. Connect via `ssh pico@lightaprs-gateway.local` w
 
 ### What version of Direwolf is installed?
 
-**Direwolf 1.8** compiled from source on the device.
+**Direwolf 1.9 (dev)** compiled from source on the device.
 
 ### Is there enough RAM and CPU for custom development?
 
