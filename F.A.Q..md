@@ -16,7 +16,7 @@ For example, the **Diamond SG-7900** dual-band mobile antenna (which I use at ho
 
 ### Can I change the operating frequency?
 
-Yes. The SA818V transceiver supports the **134–174 MHz** VHF range. You can change the TX and RX frequency through the web interface (Radio Config page) or by editing `/home/pico/lightaprs_conf/radio.conf`. The default APRS frequency varies by region (e.g., 144.8000 MHz in Europe, 144.3900 MHz in North America).
+Yes. Although the SA818V transceiver module itself supports the 134–174 MHz VHF range, the LightAPRS Gateway board includes a **7-element low-pass filter (LPF)** designed for the **144–146 MHz** amateur band. You can change the TX and RX frequency within this range through the web interface (Radio Config page) or by editing `/home/pico/lightaprs_conf/radio.conf`. The default APRS frequency varies by region (e.g., 144.8000 MHz in Europe, 144.3900 MHz in North America).
 
 ### Can I adjust the transmit power?
 
@@ -55,6 +55,16 @@ The board is powered via **USB Type-C** (5V). You can use any standard USB power
 ### Does the board support Power over Ethernet (PoE)?
 
 No. The Ethernet port provides network connectivity only. Power must be supplied via the USB-C connector.
+
+### What happens after a power outage?
+
+The board **automatically boots up and resumes operation** when power is restored — no manual intervention needed. All services (Direwolf, web interface, WiFi) start automatically on boot. This makes the LightAPRS Gateway ideal for **unattended remote installations** such as rooftops, hilltops, or mountain repeater sites where physical access is difficult.
+
+The Luckfox platform is designed for always-on embedded applications (commonly used in security cameras), so reliable auto-recovery is built into the hardware and software.
+
+### What happens when I run the shutdown command?
+
+The board does not fully power off — `sudo shutdown` actually performs a **reboot**. This is by design for the Luckfox platform. The board will restart and all services will come back up automatically. To completely power off the board, disconnect the USB-C power cable.
 
 ### Can I use the board without WiFi, using Ethernet only?
 
