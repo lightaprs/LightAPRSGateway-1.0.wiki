@@ -8,7 +8,7 @@ This guide explains how to re-flash the LightAPRS Gateway firmware image if you 
 
 Download the latest LightAPRS Gateway firmware image from:
 
-**[LightAPRS Gateway Firmware Image]**
+**[LightAPRS Gateway Firmware Image (update.img.zip)](https://github.com/lightaprs/LightAPRSGateway-1.0-firmware/releases/download/v1.0/update.img.zip)**
 
 Extract the downloaded archive. You will need the `update.img` file for flashing.
 
