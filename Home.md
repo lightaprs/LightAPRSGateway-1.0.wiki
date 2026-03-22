@@ -9,6 +9,7 @@ Welcome to the **LightAPRS Gateway** wiki! Here you'll find guides, configuratio
 
 ## Guides
 
+- **[Direwolf Configuration Guide](https://github.com/lightaprs/LightAPRSGateway-1.0/wiki/Direwolf-Configuration-Guide)** — Set up Digipeater, iGate, or both with sensor data
 - **[Firmware Image Update Guide](https://github.com/lightaprs/LightAPRSGateway-1.0/wiki/Firmware-Image-Update-Guide)** — Re-flash the factory image if you need to restore the operating system
 
 ## Reference
