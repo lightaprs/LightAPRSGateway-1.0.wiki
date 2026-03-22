@@ -120,6 +120,8 @@ The key services are lightweight:
 
 <img width="500" height="359" alt="lightaprs_gateway_system_info" src="https://github.com/user-attachments/assets/83e8ef03-63f1-4f67-ba18-0129933d1000" />
 
+For detailed system internals (services, permissions, GPIO mapping, ALSA configuration), see the [Firmware Repository](https://github.com/lightaprs/LightAPRSGateway-1.0-firmware).
+
 ### Can I install additional software packages?
 
 Yes. The board runs an Ubuntu 22.04 installation with `apt` package manager. You can install additional packages as needed, keeping in mind the available storage space (~3.2 GB free by default).
