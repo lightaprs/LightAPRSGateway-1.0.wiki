@@ -16,8 +16,8 @@ Extract the downloaded archive. You will need the `update.img` file for flashing
 
 ### Windows
 
-1. Download and extract **[SocToolKit](https://files.luckfox.com/wiki/Luckfox-Pico/Software/SocToolKit_v1.98.zip)**
-2. Download and install **[DriverAssistant](https://files.luckfox.com/wiki/Luckfox-Pico/Software/DriverAssistant_v5.13.zip)** — this installs the Rockchip USB drivers required for your PC to recognize the board in flash mode
+1. Download and extract **[SocToolKit](https://files.luckfox.com/wiki/Luckfox-Pico/Software/SocToolKit_v1.98_20240705_01_win.zip)**
+2. Download and install **[DriverAssistant](https://files.luckfox.com/wiki/Omni3576/TOOLS/DriverAssitant_v5.13.zip)** — this installs the Rockchip USB drivers required for your PC to recognize the board in flash mode
 
 ### Linux
 
@@ -30,14 +30,14 @@ sudo cp upgrade_tool /usr/local/bin
 sudo chmod +x /usr/local/bin/upgrade_tool
 ```
 
-Download: [upgrade_tool v2.17 for Linux](https://files.luckfox.com/wiki/Luckfox-Pico/Software/upgrade_tool_v2.17_for_linux.zip)
+Download: [upgrade_tool v2.17 for Linux](https://wiki.luckfox.com/assets/files/upgrade_tool_v2.17-bfd48dcdba9fd8013872ca2abff19a8d.zip)
 
 ### macOS
 
 Download the appropriate **upgrade_tool** version for your macOS:
 
-- [upgrade_tool v2.25 for macOS 12.7+](https://files.luckfox.com/wiki/Luckfox-Pico/Software/upgrade_tool_v2.25_for_mac_12.7.zip)
-- [upgrade_tool v2.44 for macOS 15.1+](https://files.luckfox.com/wiki/Luckfox-Pico/Software/upgrade_tool_v2.44_for_mac_15.1.zip)
+- [upgrade_tool v2.25 for macOS 12.7+](https://wiki.luckfox.com/assets/files/upgrade_tool_v2.25_for_mac-be4af178e48d6a55755c118d1d3c2f7e.zip)
+- [upgrade_tool v2.44 for macOS 15.1+](https://wiki.luckfox.com/assets/files/upgrade_tool_v2.44_for_mac-d34c9648a1c9bd0e965d598dc3183b67.zip)
 
 Extract and make it executable:
 
