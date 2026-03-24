@@ -19,6 +19,8 @@ Extract the downloaded archive. You will need the `update.img` file for flashing
 1. Download and extract **[SocToolKit](https://files.luckfox.com/wiki/Luckfox-Pico/Software/SocToolKit_v1.98_20240705_01_win.zip)**
 2. Download and install **[DriverAssistant](https://files.luckfox.com/wiki/Omni3576/TOOLS/DriverAssitant_v5.13.zip)** — this installs the Rockchip USB drivers required for your PC to recognize the board in flash mode
 
+> **Tip:** If links above are broken, you can use [this link](https://wiki.luckfox.com/Luckfox-Pico-Pi/Flash-image/) to download those programs.
+
 ### Linux
 
 Download and install **upgrade_tool**:
